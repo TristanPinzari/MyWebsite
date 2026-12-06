@@ -19,7 +19,12 @@ export default function ContactForm() {
   };
 
   return (
-    <form id="contactForm" className="fadeIn" onSubmit={handleSubmit}>
+    <form
+      id="contactForm"
+      className="fadeIn"
+      data-slugcat-terrain
+      onSubmit={handleSubmit}
+    >
       <p className="centerText">{result}</p>
       <input
         type="hidden"

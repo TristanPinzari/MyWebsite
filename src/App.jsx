@@ -108,7 +108,7 @@ function App() {
         </button>
       </div>
       <section ref={homeRef} id="home">
-        <div>
+        <div data-slugcat-terrain>
           <HackerText className={"highlight"} textContent={"TRISTAN"} />
           <HackerText className={"highlight"} textContent={"PINZARI"} />
           <div className="film" />
@@ -137,7 +137,7 @@ function App() {
               be one of them.
             </p>
           </div>
-          <div className="fadeIn">
+          <div className="fadeIn" data-slugcat-terrain>
             <div
               className={`sliderWrapper ${isMounted ? "startAnim" : ""}`}
               id="sliderWrapper1"
@@ -162,7 +162,7 @@ function App() {
         </div>
         <p className="centerText fadeIn">Here are some of my highlights:</p>
         <div id="highlights" onMouseMove={HandleMouseMove}>
-          <div className="card fadeIn">
+          <div className="card fadeIn" data-slugcat-terrain>
             <div>
               <div
                 style={{
@@ -198,7 +198,7 @@ function App() {
               </div>
             </div>
           </div>
-          <div className="card fadeIn">
+          <div className="card fadeIn" data-slugcat-terrain>
             <div>
               <div
                 style={{
@@ -225,7 +225,7 @@ function App() {
               </div>
             </div>
           </div>
-          <div className="card fadeIn">
+          <div className="card fadeIn" data-slugcat-terrain>
             <div>
               <div
                 style={{
@@ -577,7 +577,7 @@ function App() {
           CONTACT
         </p>
         <ContactForm />
-        <div className="fadeIn">
+        <div className="fadeIn" data-slugcat-terrain>
           <FaGithubSquare
             onClick={() =>
               window.open("https://github.com/TristanPinzari", "_blank")
