@@ -1,0 +1,45 @@
+{
+  "mainAssemblyName": "SlugcatWasm",
+  "resources": {
+    "hash": "sha256-PkYXoQDLTVVpxySMNXopSwgHJuKDzdgu5TfEpn/LDjc=",
+    "fingerprinting": {
+      "SlugcatWasm.1bfvszdtpi.wasm": "SlugcatWasm.wasm",
+      "System.ComponentModel.Primitives.aikwnebvyf.wasm": "System.ComponentModel.Primitives.wasm",
+      "System.ComponentModel.TypeConverter.2ju6ql7q0u.wasm": "System.ComponentModel.TypeConverter.wasm",
+      "System.Drawing.Primitives.z5k1scs5hi.wasm": "System.Drawing.Primitives.wasm",
+      "System.Drawing.hw6juw930h.wasm": "System.Drawing.wasm",
+      "System.ObjectModel.uxsy7z9guy.wasm": "System.ObjectModel.wasm",
+      "System.Private.CoreLib.4icookmotc.wasm": "System.Private.CoreLib.wasm",
+      "System.Runtime.InteropServices.JavaScript.ohypg4eb8v.wasm": "System.Runtime.InteropServices.JavaScript.wasm",
+      "dotnet.js": "dotnet.js",
+      "dotnet.native.50iqa8w3ys.js": "dotnet.native.js",
+      "dotnet.native.pk43x8e436.wasm": "dotnet.native.wasm",
+      "dotnet.runtime.ew19f13umk.js": "dotnet.runtime.js"
+    },
+    "jsModuleNative": {
+      "dotnet.native.50iqa8w3ys.js": "sha256-pQdXuxfVeqYHOwd5HUM2ERd7OnXirj9JTF37b6OdTAc="
+    },
+    "jsModuleRuntime": {
+      "dotnet.runtime.ew19f13umk.js": "sha256-Isv/63htfX73xgn3/2cZMtk4S8xBcbmlXRgJMDv4mhI="
+    },
+    "wasmNative": {
+      "dotnet.native.pk43x8e436.wasm": "sha256-6fprjjfQGsopiMetOMnTFT7N83KgQiUia8r8F1s/HUI="
+    },
+    "coreAssembly": {
+      "System.Private.CoreLib.4icookmotc.wasm": "sha256-tGIUxZnGbt7rKAoXMBIc7ojk+mV5LGHLUcwjh/EWxLE=",
+      "System.Runtime.InteropServices.JavaScript.ohypg4eb8v.wasm": "sha256-3LpK8DwH3LpnkmuwMSCV65/FNdrQfSmiOYsP3x50RzM="
+    },
+    "assembly": {
+      "SlugcatWasm.1bfvszdtpi.wasm": "sha256-w4gFg361c6fVwD4kJ5ShAvj/Wz2ejCemt6KymOTD4gQ=",
+      "System.ComponentModel.Primitives.aikwnebvyf.wasm": "sha256-0g7nQAPBomJtT/jVfmN6k/gpuJaWemYUcTZtDmKGnoU=",
+      "System.ComponentModel.TypeConverter.2ju6ql7q0u.wasm": "sha256-Dp6CvQXWsa8sFJ4gELSXnXX62HJLWbnhEJdirNVKJnw=",
+      "System.Drawing.Primitives.z5k1scs5hi.wasm": "sha256-qZcbMFESBP6fihnC653SG5qM9yx1imm000aXhfu5qo0=",
+      "System.Drawing.hw6juw930h.wasm": "sha256-sVd5Meh8b3wkgHv7ZItuRv6q7+reySfZ+v4u+a/RBfE=",
+      "System.ObjectModel.uxsy7z9guy.wasm": "sha256-AiqCz89Y0JM9IAmbKqV1U/kBxOYxcrDzGf908I17Zrg="
+    }
+  },
+  "cacheBootResources": true,
+  "debugLevel": 0,
+  "linkerEnabled": true,
+  "globalizationMode": "invariant"
+}
